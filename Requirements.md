@@ -10,8 +10,7 @@ Requirements of the project will be documented here
 ### **Requirements**
 
 * Users shall be able to create an account
-* Users shall be able to create an account as a teacher
-* Users shall be able to create an account as a student
+* An account shall be both teacher and student
 * Users shall be able to login using their created account
 * Non registered user should not be able to see any page other than registration
 * Teachers should be able to create a topic
@@ -21,9 +20,9 @@ Requirements of the project will be documented here
 * Teacher shall be able to add selected result to the course
 * Teacher shall be able to search the selected keyword from the Course using the API and should be able to display it in the course
 * Teacher shall be able to create a quiz for a course
-* Quiz shall have 1 question
-* Quiz shall have 1 correct answer
-* Quiz shall have 2 answers
+* Quiz shall have question
+* Quiz shall have 1 correct answer for each question
+* Quiz shall have 3 choices
 * Students shall fail if they select the wrong answer, succeed if they select the correct answer
 * Students shall be able to re take the course if they fail
 * Courses shall be seen by teachers and students
